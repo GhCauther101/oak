@@ -1,0 +1,42 @@
+# Default GCC output & executables
+a.out
+*.exe
+*.out
+*.app
+*.elf
+*.bin
+
+# Object files
+*.o
+*.obj
+*.ko
+*.lo
+*.slo
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Preprocessed & assembly files (-E, -S, -save-temps)
+*.i
+*.ii
+*.s
+*.bc
+
+# Static & shared libraries
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Debug symbols & coverage artifacts
+*.dSYM/
+*.pdb
+*.dwo
+*.gcno
+*.gcda
+*.gcov
